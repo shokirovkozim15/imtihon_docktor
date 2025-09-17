@@ -1,0 +1,199 @@
+header{
+    display: flex;
+    align-items: center;
+    padding: 10px;
+    justify-content: space-around;
+    
+
+}
+a:hover{
+    color: rgb(255, 0, 0);
+}
+a{
+    transition: 2s;
+    text-decoration: none;
+    color: black;
+
+}
+.qabul:hover{
+    border: 1px solid red;
+    color: red;
+}
+.qabul{
+    transition: 2s;
+    border: 1px solid black;
+    color: rgb(0, 0, 0);
+    background-color: white;
+    border-radius: 10px;
+    padding: 10px;
+
+}
+.tepa{
+   
+    width: 1520px;
+    height: 500px;
+       background-image: url("rasm.jpg"); /* Rasm fayl nomi */
+    background-size: cover; /* To'liq ekranni qamrab oladi */
+    background-repeat: no-repeat;
+    background-position: center;
+    background-image: url("./8d77a05aae0b5a86186ed1ee3cd1a093fd90802f.png");
+}
+.dock{
+    width: 250px;
+    position: relative;
+   left: 1220px;
+   top: -105px;
+}
+.yozuv{
+    position: relative;
+    color:white ;
+top: 100px;
+left: 30px;
+    
+}
+.qabulga{
+    top: 100px;
+    right: -30px;
+    position: relative;
+    padding: 10px;
+    color: rgb(254, 254, 254);
+    border-radius: 10px;
+    border: none;
+    background-color: rgb(223, 31, 31);
+}
+.hizmatlar{
+    color: black;
+    display: flex;
+    align-items: center;
+    left: 780px;
+    position: absolute;
+    z-index: 1;
+    
+}
+.ong1{
+margin-top:100px;
+}
+
+.hijoma{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+   gap: 100px;
+}
+.manual{
+    display: flex;
+      justify-content: center;
+    align-items: center;
+    display: flex;
+   gap: 100px;
+}
+p{
+    width: 500px;
+}
+.form-container {
+    background-color: white;
+    padding: 30px;
+    border: 2px solid #0077b6;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    width: 300px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+input {
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+button {
+    padding: 12px;
+    background-color: #4cd964;
+    color: white;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #3ecf59;
+}
+    .map-container {
+      max-width: 600px;
+      margin: auto;
+      border: 2px solid #0077b6;
+      border-radius: 10px;
+      overflow: hidden;
+    }
+    .bilmadim{
+        padding: 50px;
+        align-items: center;
+        background-color: #0077b6;
+        margin-top: 100px;
+        display: flex;
+        gap: 200px;
+        justify-content: center;
+    }
+    .chap2{
+        width: 400px;
+        height: 400px;
+    }
+      .ong2{
+        margin-top: 130px;
+        width: 400px;
+        height: 400px;
+    }
+    
+.navbar {
+  background-color: #1e1e1e;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+}
+
+.logo-section {
+  display: flex;
+  align-items: center;
+}
+
+.logo-section img {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  margin-right: 10px;
+}
+
+.logo-text {
+  color: #d12f54;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.nav-links {
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  font-size: 14px;
+  letter-spacing: 1px;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: #d12f54;
+  font-weight: bold;
+}
